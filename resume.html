@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ria Zhang | Resume | ANT Youth Foundation</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #2563eb;
+            --accent-hover: #1d4ed8;
+            --text-main: #334155;
+            --bg-light: #f8fafc;
+            --border-color: #e2e8f0;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-main);
+            background-color: var(--white);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: var(--white);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-brand {
+            font-weight: 800;
+            font-size: 1.2em;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.95em;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 15px 0;
+            font-size: 2.6em;
+            letter-spacing: -1px;
+            font-weight: 800;
+        }
+
+        header p {
+            margin: 0 auto;
+            font-size: 1.15em;
+            color: #94a3b8;
+            max-width: 650px;
+        }
+
+        header a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+
+        section {
+            margin-bottom: 48px;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.6em;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--border-color);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .entry {
+            margin-bottom: 22px;
+        }
+
+        .entry h3 {
+            color: var(--primary);
+            font-size: 1.1em;
+            margin-bottom: 4px;
+        }
+
+        ul {
+            margin: 8px 0 8px 24px;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: var(--accent);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            color: var(--accent-hover);
+        }
+
+        footer {
+            background: var(--primary);
+            color: #94a3b8;
+            text-align: center;
+            padding: 50px 20px;
+            font-size: 0.9em;
+        }
+
+        footer p {
+            margin: 6px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="nav-brand">ANT Youth Foundation</a>
+        <ul class="nav-links">
+            <li><a href="index.html#mission">Mission</a></li>
+            <li><a href="index.html#programs">Programs</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="medbridge-privacy.html">Medbridge Privacy</a></li>
+        </ul>
+    </nav>
+
+    <!-- Banner -->
+    <header>
+        <h1>Ria Zhang</h1>
+        <p>Student developer and researcher exploring biology, medicine, and AI in healthcare</p>
+        <p><a href="https://github.com/RiaZ-afk/">github.com/RiaZ-afk</a></p>
+    </header>
+
+    <div class="container">
+
+        <section id="objective">
+            <h2>Objective</h2>
+            <p>Homeschooled student with a strong foundation in AP-level biology and chemistry, calculus, and programming, seeking to explore biology and medicine.</p>
+        </section>
+
+        <section id="education">
+            <h2>Education &amp; Coursework</h2>
+            <div class="entry">
+                <h3>Homeschool, Grade 8 (expected graduation 2031)</h3>
+                <ul>
+                    <li>AP Biology &amp; AP Chemistry (AP exam planned)</li>
+                    <li>AoPS Calculus: in progress</li>
+                    <li>San Jose City College courses: Public Health, Intro to Statistics, Art Appreciation, Intro to Sociology</li>
+                    <li>CTD Talent Search SAT score: 1540</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Research &amp; Projects</h2>
+            <div class="entry">
+                <h3>Medbridge App &ndash; Creator and Developer</h3>
+                <ul>
+                    <li>Built a mobile app with Flutter, Cursor, and Xcode that explains complex medical terms for bilingual immigrant families</li>
+                    <li>Taught myself AI-assisted coding using Claude and Cursor</li>
+                    <li>Built a medication journal website to help bilingual users understand medical terminology</li>
+                    <li><a href="medbridge-privacy.html" class="back-link" style="margin-top:0;">Medbridge Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="entry">
+                <h3>Eczema Research Paper</h3>
+                <ul>
+                    <li>Writing &ldquo;The gut-brain-skin axis in atopic dermatitis: can AI help us decode the missing links?&rdquo; using the ATOMIC dataset, Python, and models including XGBoost, Random Forest, Logistic Regression, and GATv2</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li><strong>Programming:</strong> Python, Java, Flutter</li>
+                <li><strong>Tools:</strong> Cursor, Xcode, Claude (AI-assisted development)</li>
+                <li><strong>Lab and clinical:</strong> respirometry, dissection, suturing, CPR</li>
+                <li><strong>Interests:</strong> medical research, biology, AI in healthcare</li>
+            </ul>
+        </section>
+
+        <section id="lab">
+            <h2>Laboratory &amp; Hands-On Experience</h2>
+            <ul>
+                <li>AP Biology cellular respiration lab: used respirometers with germinating peas, non-germinating peas, and beads, and tracked water-level changes to calculate respiration rates</li>
+                <li>Independent ant food-preference experiment: tested six foods and counted ants at each after one hour</li>
+                <li>Middle school fish dissection with a lab partner, building anatomy and lab skills</li>
+            </ul>
+        </section>
+
+        <section id="honors">
+            <h2>Leadership &amp; Honors</h2>
+            <ul>
+                <li>National Math Stars: selected as one of the first twelve Pilot Stars nationwide</li>
+                <li>Davidson Young Scholars: program for profoundly gifted students</li>
+                <li>Davidson Ambassador: service and leadership program</li>
+                <li>Caroline D. Bradley Scholarship: Semi-finalist, national scholarship for gifted students</li>
+            </ul>
+        </section>
+
+        <section id="summer">
+            <h2>Summer Programs</h2>
+            <div class="entry">
+                <h3>Summer Springboard Medicine Camp, UC Berkeley (residential)</h3>
+                <ul>
+                    <li>Practiced suturing on simulated skin and earned a CPR certification</li>
+                    <li>Learned patient diagnosis techniques from EMTs and took academic classes</li>
+                </ul>
+            </div>
+        </section>
+
+        <a class="back-link" href="index.html">&larr; Back to ANT Youth Foundation</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ANT Youth Foundation. All Rights Reserved.</p>
+        <p>A registered non-profit organization dedicated to youth education and technological advancement.</p>
+    </footer>
+
+</body>
+</html>
