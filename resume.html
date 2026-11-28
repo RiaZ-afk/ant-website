@@ -104,6 +104,66 @@
             margin-bottom: 16px;
         }
 
+        /* Contact buttons */
+        .contact {
+            display: flex;
+            gap: 12px;
+            margin-top: 8px;
+        }
+
+        .contact a {
+            width: 46px;
+            height: 46px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--white);
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .contact a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px -8px rgba(0, 0, 0, 0.25);
+        }
+
+        .contact svg {
+            width: 22px;
+            height: 22px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .contact a.download {
+            width: auto;
+            padding: 0 18px;
+            gap: 10px;
+            font-weight: 600;
+            font-size: 0.95em;
+            white-space: nowrap;
+        }
+
+        .video-wrap {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #000;
+        }
+
+        .video-wrap iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
         /* Screenshots */
         .gallery {
             margin-top: 40px;
@@ -169,6 +229,15 @@
             <h1>Ria Z.</h1>
             <p>I am a homeschooled 8th grader in San Jose, California studying AP Biology, AP Chemistry, and calculus. I am a Davidson Young Scholar and Ambassador, and one of the first twelve National Math Stars Pilot Stars. I want to explore biology and medicine, especially how AI can help healthcare.</p>
             <p>I created Medbridge, a mobile app that explains complex medical terms for bilingual immigrant families. I am also writing a research paper on the gut-brain-skin axis in atopic dermatitis, using machine learning on the ATOMIC dataset. I previously attended the Summer Springboard Medicine Camp at UC Berkeley, where I learned suturing and CPR.</p>
+            <div class="contact">
+                <a href="mailto:admin@antcenter.org" aria-label="Email admin@antcenter.org" title="admin@antcenter.org">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+                </a>
+                <a class="download" href="Ria-Zhang-Resume.pdf" download="Ria-Zhang-Resume.pdf" aria-label="Download resume (PDF)">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"></path><path d="M7 11l5 5 5-5"></path><path d="M5 20h14"></path></svg>
+                    <span>Download Resume</span>
+                </a>
+            </div>
         </section>
 
         <section class="gallery">
@@ -184,6 +253,13 @@
                     <img src="images/davidson-ambassador.png" alt="Davidson Young Scholars Class of 2026 Ambassadors profile for the Medbridge project">
                 </a>
                 <figcaption>Davidson Young Scholars <a href="https://www.davidsongifted.org/gifted-programs/young-scholars/program-benefits/ambassador-program/class-of-2026-ambassadors/">Class of 2026 Ambassadors</a>: Project Medbridge</figcaption>
+            </figure>
+
+            <figure class="shot">
+                <div class="video-wrap">
+                    <iframe src="https://www.youtube-nocookie.com/embed/vF_nsyzEyL0" title="YouTube video" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <figcaption>Video on <a href="https://www.youtube.com/watch?v=vF_nsyzEyL0">YouTube</a></figcaption>
             </figure>
 
             <figure class="shot">
