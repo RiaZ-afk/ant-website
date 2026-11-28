@@ -3,15 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About the Founder | ANT Youth Foundation</title>
+    <title>Ria Z. | About the Founder | ANT Youth Foundation</title>
     <style>
         :root {
-            --primary: #0f172a;
-            --accent: #2563eb;
-            --accent-hover: #1d4ed8;
-            --text-main: #334155;
-            --bg-light: #f8fafc;
-            --border-color: #e2e8f0;
+            --bg: #fbfaf7;
+            --text: #2b2b2b;
+            --muted: #6b6b6b;
+            --border: #e6e3dc;
             --white: #ffffff;
         }
 
@@ -24,242 +22,178 @@
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.7;
-            color: var(--text-main);
-            background-color: var(--white);
+            color: var(--text);
+            background-color: var(--bg);
         }
 
+        /* Top bar */
         nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 40px;
-            background: var(--white);
-            border-bottom: 1px solid var(--border-color);
+            background: var(--bg);
+            border-bottom: 1px solid var(--border);
             position: sticky;
             top: 0;
             z-index: 1000;
         }
 
+        .nav-inner {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 14px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
         .nav-brand {
-            font-weight: 800;
-            font-size: 1.2em;
-            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            font-size: 1.1em;
+            color: var(--text);
             text-decoration: none;
+        }
+
+        .nav-brand .icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: var(--text);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1em;
         }
 
         .nav-links {
             display: flex;
-            gap: 30px;
+            gap: 28px;
             list-style: none;
         }
 
         .nav-links a {
             text-decoration: none;
-            color: var(--text-main);
-            font-weight: 600;
-            font-size: 0.95em;
-            transition: color 0.2s;
+            color: var(--text);
+            font-weight: 500;
+            font-size: 0.98em;
         }
 
         .nav-links a:hover {
-            color: var(--accent);
+            text-decoration: underline;
         }
 
-        header {
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-            color: white;
-            padding: 70px 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            margin: 15px 0;
-            font-size: 2.6em;
-            letter-spacing: -1px;
-            font-weight: 800;
-        }
-
-        header p {
+        /* Page */
+        main {
+            max-width: 1000px;
             margin: 0 auto;
-            font-size: 1.15em;
-            color: #94a3b8;
-            max-width: 650px;
+            padding: 56px 24px 80px;
         }
 
-        header a {
-            color: #60a5fa;
-            text-decoration: none;
-        }
-
-        .container {
-            max-width: 850px;
-            margin: 0 auto;
-            padding: 60px 24px;
-        }
-
-        section {
-            margin-bottom: 48px;
-        }
-
-        h2 {
-            color: var(--primary);
-            font-size: 1.6em;
-            margin-bottom: 16px;
-            padding-bottom: 8px;
-            border-bottom: 2px solid var(--border-color);
-            font-weight: 700;
-            letter-spacing: -0.5px;
-        }
-
-        .entry {
-            margin-bottom: 22px;
-        }
-
-        .entry h3 {
-            color: var(--primary);
-            font-size: 1.1em;
-            margin-bottom: 4px;
-        }
-
-        ul {
-            margin: 8px 0 8px 24px;
-        }
-
-        li {
-            margin: 6px 0;
-        }
-
-        .back-link {
-            display: inline-block;
-            margin-top: 10px;
-            color: var(--accent);
+        h1 {
+            font-size: 2.8em;
             font-weight: 600;
-            text-decoration: none;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            margin-bottom: 14px;
         }
 
-        .back-link:hover {
-            color: var(--accent-hover);
+        .bio p {
+            font-size: 1.05em;
+            max-width: 820px;
+            margin-bottom: 16px;
         }
 
-        footer {
-            background: var(--primary);
-            color: #94a3b8;
-            text-align: center;
-            padding: 50px 20px;
-            font-size: 0.9em;
+        /* Screenshots */
+        .gallery {
+            margin-top: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
         }
 
-        footer p {
-            margin: 6px 0;
+        .shot {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.12);
+        }
+
+        .shot a {
+            display: block;
+        }
+
+        .shot img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .shot figcaption {
+            padding: 12px 18px;
+            font-size: 0.95em;
+            color: var(--muted);
+            border-top: 1px solid var(--border);
+        }
+
+        .shot figcaption a {
+            color: var(--text);
+            text-decoration: underline;
+            display: inline;
+        }
+
+        @media (max-width: 640px) {
+            .nav-inner { padding: 12px 16px; }
+            main { padding: 36px 16px 60px; }
+            h1 { font-size: 2.2em; }
         }
     </style>
 </head>
 <body>
 
-    <!-- Navigation -->
     <nav>
-        <a href="index.html" class="nav-brand">ANT Youth Foundation</a>
-        <ul class="nav-links">
-            <li><a href="index.html#mission">Mission</a></li>
-            <li><a href="index.html#programs">Programs</a></li>
-            <li><a href="index.html#about">About</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
-            <li><a href="medbridge-privacy.html">Medbridge Privacy</a></li>
-        </ul>
+        <div class="nav-inner">
+            <a href="index.html" class="nav-brand">
+                <span class="icon" aria-hidden="true">&#8962;</span>
+                <span>Ria Z.</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">ANT Youth Foundation</a></li>
+            </ul>
+        </div>
     </nav>
 
-    <!-- Banner -->
-    <header>
-        <h1>Ria Z.</h1>
-        <p><a href="https://github.com/RiaZ-afk/">https://github.com/RiaZ-afk/</a></p>
-        <p>San Jose, California</p>
-    </header>
-
-    <div class="container">
-
-        <section id="objective">
-            <h2>Objective</h2>
-            <p>Homeschooled student with a strong foundation in AP-level biology and chemistry, calculus, and programming, seeking to explore biology and medicine.</p>
+    <main>
+        <section class="bio">
+            <h1>Ria Z.</h1>
+            <p>I am a homeschooled 8th grader in San Jose, California studying AP Biology, AP Chemistry, and calculus. I am a Davidson Young Scholar and Ambassador, and one of the first twelve National Math Stars Pilot Stars. I want to explore biology and medicine, especially how AI can help healthcare.</p>
+            <p>I created Medbridge, a mobile app that explains complex medical terms for bilingual immigrant families. I am also writing a research paper on the gut-brain-skin axis in atopic dermatitis, using machine learning on the ATOMIC dataset. I previously attended the Summer Springboard Medicine Camp at UC Berkeley, where I learned suturing and CPR.</p>
         </section>
 
-        <section id="education">
-            <h2>Education &amp; Coursework</h2>
-            <div class="entry">
-                <h3>Homeschool, Grade 8 (expected graduation 2031)</h3>
-                <ul>
-                    <li>AP Biology, AP Chemistry, AoPS Calculus</li>
-                    <li>San Jose City College courses: Public Health, Intro to Statistics, Art Appreciation, Intro to Sociology</li>
-                    <li>CTD Talent Search SAT score: 1540</li>
-                </ul>
-            </div>
+        <section class="gallery">
+            <figure class="shot">
+                <a href="https://nationalmathstars.org/star_stories/ria-of-ants-and-algorithms/">
+                    <img src="images/nms-star-story.png" alt="National Math Stars Star Story: Ria: Of Ants and Algorithms">
+                </a>
+                <figcaption>National Math Stars Star Story: <a href="https://nationalmathstars.org/star_stories/ria-of-ants-and-algorithms/">Ria: Of Ants and Algorithms</a></figcaption>
+            </figure>
+
+            <figure class="shot">
+                <a href="https://www.davidsongifted.org/gifted-programs/young-scholars/program-benefits/ambassador-program/class-of-2026-ambassadors/">
+                    <img src="images/davidson-ambassador.png" alt="Davidson Young Scholars Class of 2026 Ambassadors profile for the Medbridge project">
+                </a>
+                <figcaption>Davidson Young Scholars <a href="https://www.davidsongifted.org/gifted-programs/young-scholars/program-benefits/ambassador-program/class-of-2026-ambassadors/">Class of 2026 Ambassadors</a>: Project Medbridge</figcaption>
+            </figure>
+
+            <figure class="shot">
+                <a href="https://www.instagram.com/p/DXhaUI9DLj5/">
+                    <img src="images/nms-instagram-post.png" alt="National Math Stars Instagram post about Medbridge">
+                </a>
+                <figcaption>National Math Stars on <a href="https://www.instagram.com/p/DXhaUI9DLj5/">Instagram</a></figcaption>
+            </figure>
         </section>
-
-        <section id="projects">
-            <h2>Research &amp; Projects</h2>
-            <div class="entry">
-                <h3>Medbridge App &ndash; Creator and Developer</h3>
-                <ul>
-                    <li>Built a mobile app with Flutter, Cursor, and Xcode that explains complex medical terms for bilingual immigrant families</li>
-                    <li>Taught myself AI-assisted coding using Claude and Cursor</li>
-                    <li>Built a medication journal website to help bilingual users understand medical terminology</li>
-                </ul>
-            </div>
-            <div class="entry">
-                <h3>Eczema Research Paper</h3>
-                <ul>
-                    <li>Writing &ldquo;The gut-brain-skin axis in atopic dermatitis: can AI help us decode the missing links?&rdquo; using ATOMIC dataset, Python, and models like XGBoost, Random Forest, Logistic Regression, and GATv2.</li>
-                </ul>
-            </div>
-        </section>
-
-        <section id="skills">
-            <h2>Skills</h2>
-            <ul>
-                <li><strong>Programming:</strong> Python, Java, Flutter, Cursor, Xcode, AI-assisted Coding</li>
-                <li><strong>Lab and clinical:</strong> respirometry, dissection, suturing, CPR</li>
-                <li><strong>Interests:</strong> medical research, biology, AI in healthcare</li>
-            </ul>
-        </section>
-
-        <section id="lab">
-            <h2>Laboratory &amp; Hands-On Experience</h2>
-            <ul>
-                <li>AP Biology cellular respiration lab: used respirometers with germinating peas, non-germinating peas, and beads, and tracked water-level changes to calculate respiration rates</li>
-                <li>Independent ant food-preference experiment: tested six foods and counted ants at each after one hour</li>
-                <li>Middle school fish dissection with a lab partner, building anatomy and lab skills</li>
-            </ul>
-        </section>
-
-        <section id="honors">
-            <h2>Leadership &amp; Honors</h2>
-            <ul>
-                <li>Founder of ANT Youth Foundation </li>
-                <li>National Math Stars: selected as one of the first twelve Pilot Stars nationwide</li>
-                <li>Davidson Young Scholars: program for profoundly gifted students</li>
-                <li>Davidson Ambassador: service and leadership program</li>
-                <li>Caroline D. Bradley Scholarship: Semi-finalist, national scholarship for gifted</li>
-            </ul>
-        </section>
-
-        <section id="summer">
-            <h2>Summer Programs</h2>
-            <div class="entry">
-                <h3>Summer Springboard Medicine Camp, UC Berkeley (residential)</h3>
-                <ul>
-                    <li>Practiced suturing on simulated skin and earned a CPR certification</li>
-                    <li>Learned patient diagnosis techniques from EMTs and took academic classes</li>
-                </ul>
-            </div>
-        </section>
-
-        <a class="back-link" href="index.html">&larr; Back to ANT Youth Foundation</a>
-    </div>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 ANT Youth Foundation. All Rights Reserved.</p>
-        <p>A registered non-profit organization dedicated to youth education and technological advancement.</p>
-    </footer>
+    </main>
 
 </body>
 </html>
